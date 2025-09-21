@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    min-height: 800px;
+    min-width: 800px;
+    margin: auto;
+    background-color :#FAF3E0;
+    border: 10px #4B2E2E solid;
+    
+    
+}
+.content{
+    max-width: 900px;
+    max-height: 900px;
+    margin: 0 auto;
+
+}
+.top-section {
+margin-top: 100px;
+display: flex;
+justify-content: space-between;
+align-items: flex-end;
+
+}
+.top-section h1{
+    font-size: 43px;
+    text-transform: uppercase;
+  margin-right: 100px;
+    white-space: nowrap;
+    color: #4B2E2E;
+    margin-left: 100px;
+}
+.top-section h4{
+    text-align: end;
+    font-size: 30px;
+    font-weight: 200;
+    color: #4B2E2E;
+    margin-right: 100px;
+}
+
+.top-section img{
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px  #4B2E2E solid;
+    width: 250px;
+    height: 250px;
+    margin-left: 20px;
+}
+.about-section h2{
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+      color: #4B2E2E;
+      
+}
+.about-section  p{
+    font-size:15px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+    margin-left: 10px;
+}
+.biography h3{
+      font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+      color: #4B2E2E;
+}
+.biography ul{
+     font-size:15px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 25px;
+}
+.foot{
+    margin: 50px 0;
+}
+.foot p{
+    text-align: end;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:14px;
+    line-height: 20px;
+    letter-spacing: 1px;
+}
